@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color: black;
+            display:inline-block;
+            padding: 30px;
+            margin-right: 10px;
+           
+        }
+        
+        .moon1{
+            height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+            background-color:black;
+             color:red;
+            border-radius: 50%;
+            box-shadow: 5px 5px 5px 0px cornsilk inset ;
+        }
+        .moon2{
+             height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+            background-color:black;
+             color:red;
+            border-radius: 50%;
+            box-shadow: 10px 10px 10px 0px cornsilk inset ;
+
+        }
+        .moon3{
+             height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+            background-color:black;
+             color:red;
+            border-radius: 50%;
+            box-shadow: 20px 20px 20px 0px cornsilk inset ;
+        }
+        .moon4{
+             height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+            background-color:black;
+             color:red;
+            border-radius: 50%;
+            box-shadow: 35px 35px 25px 2px cornsilk inset ;
+        }
+        .moon5{
+             height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+            background-color:black;
+             color:red;
+            border-radius: 50%;
+            box-shadow: 50px 50px 40px 5px cornsilk inset ;
+        }
+        .moon6{
+             height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+            background-color:black;
+            color:red;
+            border-radius: 50%;
+            box-shadow: 200px 200px 0px 0px cornsilk inset ;
+        }
+    </style>
+</head>
+<body>
+    <div>
+    <div class="moon1">Hero</div>
+    <div  class="moon2">Hero</div>
+    <div  class="moon3">Hero</div>
+    <div  class="moon4">Hero</div>
+    <div  class="moon5">Hero</div>
+    <div  class="moon6">Hero</div>
+    </div>
+
+
+    
+</body>
+</html>
